@@ -1,4 +1,7 @@
 tf-env/
-mobilenetv2_tobacco_model.h5
-dataset
-preprocessed
+*.h5
+dataset/
+preprocessed/
+sample_images/
+__pycache__/
+.env
