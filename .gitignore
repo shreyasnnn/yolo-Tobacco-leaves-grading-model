@@ -1,1 +1,4 @@
 tf-env/
+mobilenetv2_tobacco_model.h5
+dataset
+preprocessed
